@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+env/
+
+# Large / generated files
+*.npy
+*.index
+
+# OS-specific
+.DS_Store
+Thumbs.db
