@@ -1,0 +1,488 @@
+[
+  {
+    "id": "q002",
+    "question": "Sind alle Menschen vor dem Gesetz gleich?",
+    "gold_article_id": "art_8",
+    "pred_article_id": "art_8",
+    "pred_answer": "",
+    "gold_answers": [
+      "Alle Menschen sind vor dem Gesetz gleich."
+    ],
+    "abstained": true,
+    "top_retrieved_articles": [
+      "art_8",
+      "art_29",
+      "art_10",
+      "art_118_b",
+      "art_119",
+      "art_32",
+      "art_30",
+      "art_9",
+      "art_29_a",
+      "art_10_a"
+    ],
+    "scores": {
+      "reader_score": 0.05960394814610481,
+      "rerank_score": 0.9997699856758118
+    }
+  },
+  {
+    "id": "q003",
+    "question": "Darf ich wegen meines Geschlechts oder meiner Herkunft diskriminiert werden?",
+    "gold_article_id": "art_8",
+    "pred_article_id": "art_37",
+    "pred_answer": "Niemand darf wegen seiner Bürgerrechte bevorzugt oder benachteiligt werden",
+    "gold_answers": [
+      "Niemand darf diskriminiert werden"
+    ],
+    "abstained": false,
+    "top_retrieved_articles": [
+      "art_8",
+      "art_10_a",
+      "art_37",
+      "art_141",
+      "art_139_a",
+      "art_119",
+      "art_156",
+      "art_38",
+      "art_33",
+      "art_9"
+    ],
+    "scores": {
+      "reader_score": 0.4640628397464752,
+      "rerank_score": 0.037947822362184525
+    }
+  },
+  {
+    "id": "q004",
+    "question": "Habe ich Anspruch auf Hilfe in einer Notlage?",
+    "gold_article_id": "art_12",
+    "pred_article_id": "art_9",
+    "pred_answer": "von den staatlichen Organen ohne Willkür und nach Treu und Glauben behandelt zu werden",
+    "gold_answers": [
+      "Wer in Not gerät und nicht in der Lage ist, für sich zu sorgen, hat Anspruch auf Hilfe und Betreuung"
+    ],
+    "abstained": false,
+    "top_retrieved_articles": [
+      "art_12",
+      "art_61",
+      "art_31",
+      "art_29",
+      "art_9",
+      "art_33",
+      "art_30",
+      "art_58",
+      "art_59",
+      "art_29_a"
+    ],
+    "scores": {
+      "reader_score": 0.2049221396446228,
+      "rerank_score": 0.0040987711399793625
+    }
+  },
+  {
+    "id": "q005",
+    "question": "Darf ich meine Religion frei ausüben?",
+    "gold_article_id": "art_15",
+    "pred_article_id": "art_23",
+    "pred_answer": "",
+    "gold_answers": [
+      "Die Glaubens- und Gewissensfreiheit ist gewährleistet."
+    ],
+    "abstained": true,
+    "top_retrieved_articles": [
+      "art_15",
+      "art_16",
+      "art_141",
+      "art_9",
+      "art_8",
+      "art_31",
+      "art_72",
+      "art_23",
+      "art_46",
+      "art_22"
+    ],
+    "scores": {
+      "reader_score": 0.13305403292179108,
+      "rerank_score": 0.001805002219043672
+    }
+  },
+  {
+    "id": "q006",
+    "question": "Habe ich Anspruch auf Schutz meiner Privatsphäre?",
+    "gold_article_id": "art_13",
+    "pred_article_id": "art_13",
+    "pred_answer": "Jede Person hat Anspruch auf Schutz vor Missbrauch ihrer persönlichen Daten",
+    "gold_answers": [
+      "Jede Person hat Anspruch auf Achtung ihres Privat- und Familienlebens"
+    ],
+    "abstained": false,
+    "top_retrieved_articles": [
+      "art_13",
+      "art_11",
+      "art_9",
+      "art_31",
+      "art_141",
+      "art_139_a",
+      "art_32",
+      "art_156",
+      "art_30",
+      "art_16"
+    ],
+    "scores": {
+      "reader_score": 0.24687312543392181,
+      "rerank_score": 0.8827322125434875
+    }
+  },
+  {
+    "id": "q007",
+    "question": "Darf ich meine Meinung frei äussern?",
+    "gold_article_id": "art_16",
+    "pred_article_id": "art_17",
+    "pred_answer": "",
+    "gold_answers": [
+      "Die Meinungs- und Informationsfreiheit ist gewährleistet."
+    ],
+    "abstained": true,
+    "top_retrieved_articles": [
+      "art_16",
+      "art_15",
+      "art_93",
+      "art_17",
+      "art_141",
+      "art_139_a",
+      "art_31",
+      "art_22",
+      "art_95",
+      "art_33"
+    ],
+    "scores": {
+      "reader_score": 0.1467510461807251,
+      "rerank_score": 0.021315325051546097
+    }
+  },
+  {
+    "id": "q008",
+    "question": "Habe ich Anspruch auf unentgeltliche Rechtspflege?",
+    "gold_article_id": "art_29",
+    "pred_article_id": "art_29",
+    "pred_answer": "Jede Person, die nicht über die erforderlichen Mittel verfügt",
+    "gold_answers": [
+      "Wer nicht über die erforderlichen Mittel verfügt, hat Anspruch auf unentgeltliche Rechtspflege"
+    ],
+    "abstained": false,
+    "top_retrieved_articles": [
+      "art_29",
+      "art_9",
+      "art_30",
+      "art_29_a",
+      "art_31",
+      "art_32",
+      "art_19",
+      "art_119_a",
+      "art_12",
+      "art_11"
+    ],
+    "scores": {
+      "reader_score": 0.40540847182273865,
+      "rerank_score": 0.9991028308868408
+    }
+  },
+  {
+    "id": "q009",
+    "question": "Welche Sprachen sind die Landessprachen der Schweiz?",
+    "gold_article_id": "art_4",
+    "pred_article_id": "art_4",
+    "pred_answer": "Deutsch, Französisch, Italienisch und Rätoromanisch",
+    "gold_answers": [
+      "Die Landessprachen sind Deutsch, Französisch, Italienisch und Rätoromanisch."
+    ],
+    "abstained": false,
+    "top_retrieved_articles": [
+      "art_4",
+      "art_70",
+      "art_172",
+      "art_175",
+      "art_1",
+      "art_69",
+      "art_18",
+      "art_2",
+      "art_186",
+      "art_121_a"
+    ],
+    "scores": {
+      "reader_score": 0.9572581052780151,
+      "rerank_score": 0.9513909220695496
+    }
+  },
+  {
+    "id": "q010",
+    "question": "Welche Grundsätze gelten für staatliches Handeln?",
+    "gold_article_id": "art_5",
+    "pred_article_id": "art_5_a",
+    "pred_answer": "der Grundsatz der Subsidiarität",
+    "gold_answers": [
+      "Grundlage und Schranke staatlichen Handelns ist das Recht"
+    ],
+    "abstained": false,
+    "top_retrieved_articles": [
+      "art_5",
+      "art_5_a",
+      "art_35",
+      "art_127",
+      "art_94",
+      "art_104",
+      "art_102",
+      "art_129_a",
+      "art_89",
+      "art_129"
+    ],
+    "scores": {
+      "reader_score": 0.5128035545349121,
+      "rerank_score": 0.6722136735916138
+    }
+  },
+  {
+    "id": "q011",
+    "question": "Wer bildet die Schweizerische Eidgenossenschaft?",
+    "gold_article_id": "art_1",
+    "pred_article_id": "art_2",
+    "pred_answer": "",
+    "gold_answers": [
+      "Die Schweizerische Eidgenossenschaft ist die Gemeinschaft der Kantone"
+    ],
+    "abstained": true,
+    "top_retrieved_articles": [
+      "art_1",
+      "art_2",
+      "art_149",
+      "art_175",
+      "art_150",
+      "art_39",
+      "art_47",
+      "art_54",
+      "art_58",
+      "art_63_a"
+    ],
+    "scores": {
+      "reader_score": 0.040945157408714294,
+      "rerank_score": 0.5738961696624756
+    }
+  },
+  {
+    "id": "q012",
+    "question": "Ist die Schweiz ein Bundesstaat?",
+    "gold_article_id": "art_1",
+    "pred_article_id": "art_99",
+    "pred_answer": "Das Geld- und Währungswesen ist Sache des Bundes",
+    "gold_answers": [
+      "Die Schweizerische Eidgenossenschaft ist ein Bundesstaat"
+    ],
+    "abstained": false,
+    "top_retrieved_articles": [
+      "art_54",
+      "art_1",
+      "art_58",
+      "art_136",
+      "art_121",
+      "art_187",
+      "art_99",
+      "art_65",
+      "art_184",
+      "art_173"
+    ],
+    "scores": {
+      "reader_score": 0.5827071070671082,
+      "rerank_score": 0.09743864834308624
+    }
+  },
+  {
+    "id": "q013",
+    "question": "Welche Rechte haben Kinder und Jugendliche?",
+    "gold_article_id": "art_11",
+    "pred_article_id": "art_62",
+    "pred_answer": "Die Kantone sorgen für eine ausreichende Sonderschulung",
+    "gold_answers": [
+      "Kinder und Jugendliche haben Anspruch auf besonderen Schutz ihrer Unversehrtheit"
+    ],
+    "abstained": false,
+    "top_retrieved_articles": [
+      "art_11",
+      "art_41",
+      "art_67",
+      "art_62",
+      "art_123",
+      "art_67_a",
+      "art_118",
+      "art_10",
+      "art_15",
+      "art_16"
+    ],
+    "scores": {
+      "reader_score": 0.5232169032096863,
+      "rerank_score": 0.11396561563014984
+    }
+  },
+  {
+    "id": "q014",
+    "question": "Darf jemand aus der Schweiz ausgewiesen werden?",
+    "gold_article_id": "art_25",
+    "pred_article_id": "art_37",
+    "pred_answer": "Niemand darf wegen seiner Bürgerrechte bevorzugt oder benachteiligt werden",
+    "gold_answers": [
+      "Schweizerinnen und Schweizer dürfen nicht aus der Schweiz ausgewiesen werden"
+    ],
+    "abstained": false,
+    "top_retrieved_articles": [
+      "art_25",
+      "art_121",
+      "art_121_a",
+      "art_24",
+      "art_38",
+      "art_37",
+      "art_40",
+      "art_39",
+      "art_59",
+      "art_101"
+    ],
+    "scores": {
+      "reader_score": 0.47357895970344543,
+      "rerank_score": 0.00460041593760252
+    }
+  },
+  {
+    "id": "q015",
+    "question": "Ist die Wirtschaftsfreiheit gewährleistet?",
+    "gold_article_id": "art_27",
+    "pred_article_id": "art_103",
+    "pred_answer": "Er kann nötigenfalls vom Grundsatz der Wirtschaftsfreiheit abweichen",
+    "gold_answers": [
+      "Die Wirtschaftsfreiheit ist gewährleistet."
+    ],
+    "abstained": false,
+    "top_retrieved_articles": [
+      "art_27",
+      "art_94",
+      "art_102",
+      "art_100",
+      "art_103",
+      "art_101",
+      "art_104",
+      "art_23",
+      "art_16",
+      "art_17"
+    ],
+    "scores": {
+      "reader_score": 0.8089755773544312,
+      "rerank_score": 0.4846068322658539
+    }
+  },
+  {
+    "id": "q017",
+    "question": "Wer ist für die Gesetzgebung zuständig?",
+    "gold_article_id": "art_163",
+    "pred_article_id": "art_182",
+    "pred_answer": "Der Bundesrat",
+    "gold_answers": [
+      "Die Bundesversammlung erlässt die rechtsetzenden Bestimmungen"
+    ],
+    "abstained": false,
+    "top_retrieved_articles": [
+      "art_122",
+      "art_123",
+      "art_61",
+      "art_182",
+      "art_121",
+      "art_133",
+      "art_87",
+      "art_105",
+      "art_93",
+      "art_91"
+    ],
+    "scores": {
+      "reader_score": 0.9075936675071716,
+      "rerank_score": 0.6929141283035278
+    }
+  },
+  {
+    "id": "q018",
+    "question": "Wer wählt den Bundesrat?",
+    "gold_article_id": "art_175",
+    "pred_article_id": "art_168",
+    "pred_answer": "Die Bundesversammlung",
+    "gold_answers": [
+      "Der Bundesrat wird von der Bundesversammlung gewählt"
+    ],
+    "abstained": false,
+    "top_retrieved_articles": [
+      "art_175",
+      "art_176",
+      "art_168",
+      "art_145",
+      "art_174",
+      "art_187",
+      "art_177",
+      "art_178",
+      "art_180",
+      "art_179"
+    ],
+    "scores": {
+      "reader_score": 0.9165131449699402,
+      "rerank_score": 0.9941771030426025
+    }
+  },
+  {
+    "id": "q019",
+    "question": "Was ist die Aufgabe des Bundesrates?",
+    "gold_article_id": "art_174",
+    "pred_article_id": "art_180",
+    "pred_answer": "Er plant und koordiniert die staatlichen Tätigkeiten.",
+    "gold_answers": [
+      "Der Bundesrat ist die oberste leitende und vollziehende Behörde des Bundes"
+    ],
+    "abstained": false,
+    "top_retrieved_articles": [
+      "art_180",
+      "art_178",
+      "art_186",
+      "art_187",
+      "art_182",
+      "art_184",
+      "art_183",
+      "art_185",
+      "art_174",
+      "art_196"
+    ],
+    "scores": {
+      "reader_score": 0.3391270935535431,
+      "rerank_score": 0.9971333742141724
+    }
+  },
+  {
+    "id": "q020",
+    "question": "Wer ist das oberste Gericht der Schweiz?",
+    "gold_article_id": "art_188",
+    "pred_article_id": "art_148",
+    "pred_answer": "Die Bundesversammlung",
+    "gold_answers": [
+      "Das Bundesgericht ist die oberste rechtsprechende Behörde des Bundes"
+    ],
+    "abstained": false,
+    "top_retrieved_articles": [
+      "art_188",
+      "art_144",
+      "art_145",
+      "art_122",
+      "art_189",
+      "art_123",
+      "art_148",
+      "art_169",
+      "art_191_a",
+      "art_175"
+    ],
+    "scores": {
+      "reader_score": 0.9489700794219971,
+      "rerank_score": 0.00822940468788147
+    }
+  }
+]

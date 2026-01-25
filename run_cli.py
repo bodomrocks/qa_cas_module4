@@ -31,8 +31,10 @@ def main():
             print("\nAntwort:", pred["answer"])
 
         print(f"Quelle: {pred['article_num']} ({pred['heading']}) [{pred['article_id']}]")
+        print(f"Text: {pred['full_article_text']}")
         print(f"Scores: rerank={pred['rerank_score']:.4f} | reader={pred['reader_score']:.4f}")
         print("-" * 60)
+
 
 
 if __name__ == "__main__":
